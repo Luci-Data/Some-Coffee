@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Some Coffee — Cafenea în București</title>
+<meta name="description" content="Some Coffee — o cafenea locală și friendly pe Strada Ion Brezoianu 60, București. Descoperă meniul și vino la o cafea.">
+
+<meta property="og:title" content="Some Coffee — Cafenea în București">
+<meta property="og:description" content="O cafenea locală. Cafea bună. Oameni faini. Ion Brezoianu 60, București.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="latte-flori-vitrina.jpg">
+<meta property="og:locale" content="ro_RO">
+
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Some Coffee",
+  "image": "latte-flori-vitrina.jpg",
+  "telephone": "+40769899675",
+  "email": "somecoffesrl@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Strada Ion Brezoianu 60",
+    "postalCode": "010139",
+    "addressLocality": "București",
+    "addressCountry": "RO"
+  },
+  "sameAs": ["https://www.instagram.com/some__coffee"]
+}
+</script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#continut">Sari la conținut</a>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="#top" class="navbar__logo">SOME COFFEE</a>
+
+    <nav class="navbar__links" aria-label="Navigare principală">
+      <a href="#menu">MENIU</a>
+      <a href="#vibe">DESPRE NOI</a>
+      <a href="#visit">VIZITEAZĂ-NE</a>
+      <a href="#instagram">INSTAGRAM</a>
+    </nav>
+
+    <a href="#menu" class="navbar__cta btn btn--ghost">VEZI MENIUL <span aria-hidden="true">→</span></a>
+
+    <button class="navbar__burger" id="burgerBtn" aria-label="Deschide meniul de navigare" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Navigare mobilă">
+    <a href="#menu">MENIU</a>
+    <a href="#vibe">DESPRE NOI</a>
+    <a href="#visit">VIZITEAZĂ-NE</a>
+    <a href="#instagram">INSTAGRAM</a>
+    <a href="#menu" class="btn btn--dark">VEZI MENIUL →</a>
+  </nav>
+</header>
+
+<main id="continut">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero__media">
+    <img src="latte-flori-vitrina.jpg" alt="Cafea latte cu model din spumă, lângă un buchet de crizanteme, la fereastra Some Coffee" class="hero__img" decoding="async">
+  </div>
+  <div class="hero__overlay" aria-hidden="true"></div>
+
+  <div class="hero__content">
+    <p class="hero__location reveal">Ion Brezoianu 60 · București</p>
+    <h1 class="hero__title reveal">SOME<br>COFFEE</h1>
+    <p class="hero__subtitle reveal">O cafenea locală. Cafea bună. Oameni faini.</p>
+    <div class="hero__actions reveal">
+      <a href="#menu" class="btn btn--light">VEZI MENIUL <span aria-hidden="true">→</span></a>
+      <a href="#visit" class="btn btn--outline-light">VINO LA NOI <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true">
+    <span></span>
+  </div>
+</section>
+
+<!-- ============ BRAND STATEMENT ============ -->
+<section class="statement">
+  <p class="statement__eyebrow reveal">LOCAL. SIMPLU. BUN.</p>
+  <h2 class="statement__text reveal">Some Coffee e locul unde vii pentru o cafea bună<br class="lg-only"> și rămâi pentru atmosferă.</h2>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="menu" id="menu">
+  <div class="menu__head reveal">
+    <p class="section-eyebrow">MENIU</p>
+    <h2 class="section-title">CE SE BEA LA SOME</h2>
+    <p class="menu__note">Meniu demonstrativ — produsele și prețurile sunt orientative și urmează să fie actualizate cu meniul real.</p>
+  </div>
+
+  <div class="menu__ticket reveal" id="menuTicket">
+    <!-- populated by script.js from MENU_ITEMS -->
+  </div>
+</section>
+
+<!-- ============ COFFEE / PRODUCTS ============ -->
+<section class="products">
+  <div class="products__head reveal">
+    <p class="section-eyebrow">CE BEM?</p>
+    <h2 class="section-title">DE LA ESPRESSO<br>LA ICED MATCHA</h2>
+  </div>
+
+  <div class="products__row">
+    <figure class="products__item reveal">
+      <img src="espresso-laptop.jpg" alt="Ceașcă mică de espresso lângă un laptop, la o masă din Some Coffee" loading="lazy" decoding="async">
+      <figcaption>Espresso, pentru momentele de focus</figcaption>
+    </figure>
+    <figure class="products__item products__item--tall reveal">
+      <img src="iced-matcha-logo.jpg" alt="Băutură rece cu gheață, într-un pahar cu sigla Some Coffee" loading="lazy" decoding="async">
+      <figcaption>Rece, cu sigla noastră pe el</figcaption>
+    </figure>
+    <figure class="products__item reveal">
+      <img src="limonada-menta.jpg" alt="Carafă cu limonadă, lămâie și mentă, servită la Some Coffee" loading="lazy" decoding="async">
+      <figcaption>Limonadă de casă, cu mentă</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ LOCAL VIBE ============ -->
+<section class="vibe" id="vibe">
+  <div class="vibe__media reveal">
+    <img src="latte-art-scara.jpg" alt="Două cești de cafea cu latte art, așezate pe treptele de lemn din Some Coffee" loading="lazy" decoding="async">
+  </div>
+  <div class="vibe__content reveal">
+    <p class="section-eyebrow">DESPRE NOI</p>
+    <h2 class="section-title">DIN CARTIER.<br>PENTRU OAMENI.</h2>
+    <p class="vibe__text">Un loc simplu pentru o cafea bună, o pauză și oameni faini.</p>
+  </div>
+</section>
+
+<!-- ============ ATMOSPHERE GALLERY ============ -->
+<section class="gallery">
+  <div class="gallery__head reveal">
+    <p class="section-eyebrow">ATMOSFERĂ</p>
+    <h2 class="section-title">O ZI LA SOME</h2>
+  </div>
+
+  <div class="gallery__grid">
+    <div class="gallery__big reveal">
+      <img src="pahare-carton-scara.jpg" alt="Două pahare de carton cu sigla Some Coffee, pe balustrada scării din cafenea" loading="lazy" decoding="async">
+    </div>
+    <div class="gallery__small-stack">
+      <div class="gallery__small reveal">
+        <img src="espresso-laptop.jpg" alt="Espresso servit lângă un laptop deschis" loading="lazy" decoding="async">
+      </div>
+      <div class="gallery__small reveal">
+        <img src="limonada-menta.jpg" alt="Carafă cu limonadă de casă și mentă" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT US ============ -->
+<section class="visit" id="visit">
+  <div class="visit__content reveal">
+    <p class="section-eyebrow">VIZITEAZĂ-NE</p>
+    <h2 class="section-title">NE VEDEM LA SOME.</h2>
+    <p class="visit__address">
+      Strada Ion Brezoianu 60<br>
+      010139 București
+    </p>
+    <div class="visit__actions">
+      <a href="#" id="mapsLink" class="btn btn--dark" target="_blank" rel="noopener">VINO LA NOI <span aria-hidden="true">→</span></a>
+      <a href="tel:+40769899675" class="btn btn--outline">SUNĂ-NE <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <div class="visit__media reveal">
+    <img src="latte-flori-vitrina.jpg" alt="Interiorul cafenelei Some Coffee, cu o cafea latte la fereastră" loading="lazy" decoding="async">
+  </div>
+</section>
+
+<!-- ============ INSTAGRAM ============ -->
+<section class="instagram" id="instagram">
+  <div class="instagram__head reveal">
+    <p class="section-eyebrow">@SOME__COFFEE</p>
+    <h2 class="section-title">SOME, PE INSTAGRAM</h2>
+    <a href="https://www.instagram.com/some__coffee" target="_blank" rel="noopener" class="btn btn--dark">VEZI INSTAGRAMUL <span aria-hidden="true">→</span></a>
+  </div>
+
+  <div class="instagram__grid">
+    <a href="https://www.instagram.com/some__coffee" target="_blank" rel="noopener" class="instagram__cell reveal">
+      <img src="latte-flori-vitrina.jpg" alt="Cafea latte lângă un buchet de flori, la Some Coffee" loading="lazy" decoding="async">
+    </a>
+    <a href="https://www.instagram.com/some__coffee" target="_blank" rel="noopener" class="instagram__cell reveal">
+      <img src="latte-art-scara.jpg" alt="Cești de cafea cu latte art pe treptele din Some Coffee" loading="lazy" decoding="async">
+    </a>
+    <a href="https://www.instagram.com/some__coffee" target="_blank" rel="noopener" class="instagram__cell reveal">
+      <img src="iced-matcha-logo.jpg" alt="Băutură rece cu sigla Some Coffee" loading="lazy" decoding="async">
+    </a>
+    <a href="https://www.instagram.com/some__coffee" target="_blank" rel="noopener" class="instagram__cell reveal">
+      <img src="pahare-carton-scara.jpg" alt="Pahare de carton Some Coffee pe scara din cafenea" loading="lazy" decoding="async">
+    </a>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final-cta">
+  <h2 class="final-cta__title reveal">NE VEDEM LA<br>O CAFEA?</h2>
+  <p class="final-cta__address reveal">Ion Brezoianu 60 · București</p>
+  <a href="#" id="finalCtaMaps" class="btn btn--light reveal">VINO LA SOME <span aria-hidden="true">→</span></a>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <p class="footer__logo">SOME COFFEE</p>
+    <address class="footer__address">
+      Strada Ion Brezoianu 60<br>
+      010139 București
+    </address>
+    <p class="footer__contact">
+      <a href="tel:+40769899675">+40 769 899 675</a><br>
+      <a href="mailto:somecoffesrl@gmail.com">somecoffesrl@gmail.com</a>
+    </p>
+    <p class="footer__social">
+      <a href="https://www.instagram.com/some__coffee" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/share/1J1ujrunYN/" target="_blank" rel="noopener">Facebook</a>
+    </p>
+    <p class="footer__copy">© 2026 Some Coffee</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
